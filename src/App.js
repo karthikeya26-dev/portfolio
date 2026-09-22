@@ -71,7 +71,7 @@ export default function Portfolio() {
       <div className="ambient ambient-two" />
 
       <nav className="nav container">
-        <a href="#top" className="brand">MK<span>.</span></a>
+        <a href="#top" className="brand">Karthikeya Maddi<span>.</span></a>
         <div className="nav-links">
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
